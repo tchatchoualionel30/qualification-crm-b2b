@@ -1,0 +1,13 @@
+﻿contact_id,action,avant,apres,source
+C007,Changement de poste,Direction,Achats,Salon
+C010,Fusion,L010,L018,CRM
+C011,Fusion,L011,L019,Salon
+C012,Fusion,L012,L020,CRM
+C031,Changement de poste,Direction,Achats,Salon
+C062,Changement de poste,Direction,Communication,CRM
+C093,Changement de poste,Direction,Marketing,Salon
+C124,Changement de poste,Direction,Communication,CRM
+C155,Changement de poste,Direction,Achats,Salon
+C186,Changement de poste,Direction,Communication,CRM
+C217,Changement de poste,Direction,Marketing,Salon
+C248,Changement de poste,Direction,Communication,CRM
